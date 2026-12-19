@@ -1,0 +1,12 @@
+d1 total=14 draws=0 states=1 t=0s
+d2 total=196 draws=0 states=3 t=0s
+d3 total=2744 draws=0 states=10 t=0s
+d4 total=38416 draws=196 states=26 t=0s
+d5 total=535080 draws=5082 states=82 t=0s
+d6 total=7419972 draws=94290 states=270 t=0s
+d7 total=102559548 draws=1577310 states=943 t=0s
+d8 total=1413751332 draws=25287276 states=3346 t=0s
+d9 total=19438496784 draws=396731496 states=12403 t=2s
+d10 total=266584714032 draws=6137655384 states=47088 t=6s
+d11 total=3646258821072 draws=93869353368 states=183985 t=22s
+d12 total=49733452547856 draws=1420677291684 states=734046 t=87s
